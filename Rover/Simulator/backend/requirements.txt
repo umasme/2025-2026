@@ -1,0 +1,2 @@
+numpy==2.2.6
+python-can==4.6.1
